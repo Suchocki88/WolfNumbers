@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolf Number Data Table (1900-2020)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        .description {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #2196f3;
+        }
+        
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+        
+        .data-table th {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 12px 8px;
+            text-align: center;
+            font-weight: bold;
+            border: 1px solid #34495e;
+        }
+        
+        .data-table td {
+            padding: 8px;
+            text-align: center;
+            border: 1px solid #ddd;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+        }
+        
+        .data-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .data-table tr:hover {
+            background-color: #e3f2fd;
+        }
+        
+        .year-col {
+            background-color: #ecf0f1 !important;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .wolf-col {
+            color: #e74c3c;
+            font-size: 1.1em;
+        }
+        
+        .instructions {
+            background: #fff3e0;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            border-left: 4px solid #ff9800;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                padding: 15px;
+            }
+            
+            .data-table {
+                font-size: 0.8rem;
+            }
+            
+            .data-table th, .data-table td {
+                padding: 6px 4px;
+            }
+        }
+        
+        @media print {
+            body {
+                background: white;
+                margin: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                max-width: none;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Wolf Number Data Table (1900-2020)</h1>
+        
+        <div class="description">
+            <strong>About Wolf Numbers:</strong> The Wolf Number is a standardized measure of solar activity calculated as: 
+            <em>Wolf Number = 10 × (number of sunspot groups) + (total individual sunspots)</em>. 
+            This system has been used since the 1840s to track the Sun's approximately 11-year activity cycle.
+        </div>
+        
+        <table class="data-table" role="table" aria-label="Historical Wolf Number data from 1900 to 2020">
+            <thead>
+                <tr>
+                    <th scope="col">Year</th>
+                    <th scope="col">Wolf #</th>
+                    <th scope="col">Year</th>
+                    <th scope="col">Wolf #</th>
+                    <th scope="col">Year</th>
+                    <th scope="col">Wolf #</th>
+                    <th scope="col">Year</th>
+                    <th scope="col">Wolf #</th>
+                    <th scope="col">Year</th>
+                    <th scope="col">Wolf #</th>
+                    <th scope="col">Year</th>
+                    <th scope="col">Wolf #</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="year-col">1900</td><td class="wolf-col">009</td>
+                    <td class="year-col">1920</td><td class="wolf-col">037</td>
+                    <td class="year-col">1940</td><td class="wolf-col">095</td>
+                    <td class="year-col">1960</td><td class="wolf-col">112</td>
+                    <td class="year-col">1980</td><td class="wolf-col">155</td>
+                    <td class="year-col">2000</td><td class="wolf-col">119</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1901</td><td class="wolf-col">002</td>
+                    <td class="year-col">1921</td><td class="wolf-col">026</td>
+                    <td class="year-col">1941</td><td class="wolf-col">077</td>
+                    <td class="year-col">1961</td><td class="wolf-col">054</td>
+                    <td class="year-col">1981</td><td class="wolf-col">140</td>
+                    <td class="year-col">2001</td><td class="wolf-col">111</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1902</td><td class="wolf-col">005</td>
+                    <td class="year-col">1922</td><td class="wolf-col">014</td>
+                    <td class="year-col">1942</td><td class="wolf-col">027</td>
+                    <td class="year-col">1962</td><td class="wolf-col">038</td>
+                    <td class="year-col">1982</td><td class="wolf-col">116</td>
+                    <td class="year-col">2002</td><td class="wolf-col">104</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1903</td><td class="wolf-col">024</td>
+                    <td class="year-col">1923</td><td class="wolf-col">006</td>
+                    <td class="year-col">1943</td><td class="wolf-col">012</td>
+                    <td class="year-col">1963</td><td class="wolf-col">028</td>
+                    <td class="year-col">1983</td><td class="wolf-col">067</td>
+                    <td class="year-col">2003</td><td class="wolf-col">064</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1904</td><td class="wolf-col">042</td>
+                    <td class="year-col">1924</td><td class="wolf-col">017</td>
+                    <td class="year-col">1944</td><td class="wolf-col">010</td>
+                    <td class="year-col">1964</td><td class="wolf-col">010</td>
+                    <td class="year-col">1984</td><td class="wolf-col">046</td>
+                    <td class="year-col">2004</td><td class="wolf-col">040</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1905</td><td class="wolf-col">063</td>
+                    <td class="year-col">1925</td><td class="wolf-col">044</td>
+                    <td class="year-col">1945</td><td class="wolf-col">033</td>
+                    <td class="year-col">1965</td><td class="wolf-col">015</td>
+                    <td class="year-col">1985</td><td class="wolf-col">018</td>
+                    <td class="year-col">2005</td><td class="wolf-col">030</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1906</td><td class="wolf-col">054</td>
+                    <td class="year-col">1926</td><td class="wolf-col">079</td>
+                    <td class="year-col">1946</td><td class="wolf-col">092</td>
+                    <td class="year-col">1966</td><td class="wolf-col">047</td>
+                    <td class="year-col">1986</td><td class="wolf-col">013</td>
+                    <td class="year-col">2006</td><td class="wolf-col">015</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1907</td><td class="wolf-col">062</td>
+                    <td class="year-col">1927</td><td class="wolf-col">065</td>
+                    <td class="year-col">1947</td><td class="wolf-col">152</td>
+                    <td class="year-col">1967</td><td class="wolf-col">094</td>
+                    <td class="year-col">1987</td><td class="wolf-col">029</td>
+                    <td class="year-col">2007</td><td class="wolf-col">008</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1908</td><td class="wolf-col">049</td>
+                    <td class="year-col">1928</td><td class="wolf-col">078</td>
+                    <td class="year-col">1948</td><td class="wolf-col">136</td>
+                    <td class="year-col">1968</td><td class="wolf-col">106</td>
+                    <td class="year-col">1988</td><td class="wolf-col">100</td>
+                    <td class="year-col">2008</td><td class="wolf-col">003</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1909</td><td class="wolf-col">044</td>
+                    <td class="year-col">1929</td><td class="wolf-col">069</td>
+                    <td class="year-col">1949</td><td class="wolf-col">134</td>
+                    <td class="year-col">1969</td><td class="wolf-col">105</td>
+                    <td class="year-col">1989</td><td class="wolf-col">158</td>
+                    <td class="year-col">2009</td><td class="wolf-col">003</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1910</td><td class="wolf-col">018</td>
+                    <td class="year-col">1930</td><td class="wolf-col">036</td>
+                    <td class="year-col">1950</td><td class="wolf-col">083</td>
+                    <td class="year-col">1970</td><td class="wolf-col">104</td>
+                    <td class="year-col">1990</td><td class="wolf-col">142</td>
+                    <td class="year-col">2010</td><td class="wolf-col">016</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1911</td><td class="wolf-col">006</td>
+                    <td class="year-col">1931</td><td class="wolf-col">052</td>
+                    <td class="year-col">1951</td><td class="wolf-col">069</td>
+                    <td class="year-col">1971</td><td class="wolf-col">067</td>
+                    <td class="year-col">1991</td><td class="wolf-col">145</td>
+                    <td class="year-col">2011</td><td class="wolf-col">056</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1912</td><td class="wolf-col">004</td>
+                    <td class="year-col">1932</td><td class="wolf-col">024</td>
+                    <td class="year-col">1952</td><td class="wolf-col">031</td>
+                    <td class="year-col">1972</td><td class="wolf-col">069</td>
+                    <td class="year-col">1992</td><td class="wolf-col">094</td>
+                    <td class="year-col">2012</td><td class="wolf-col">057</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1913</td><td class="wolf-col">001</td>
+                    <td class="year-col">1933</td><td class="wolf-col">009</td>
+                    <td class="year-col">1953</td><td class="wolf-col">014</td>
+                    <td class="year-col">1973</td><td class="wolf-col">038</td>
+                    <td class="year-col">1993</td><td class="wolf-col">055</td>
+                    <td class="year-col">2013</td><td class="wolf-col">065</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1914</td><td class="wolf-col">009</td>
+                    <td class="year-col">1934</td><td class="wolf-col">011</td>
+                    <td class="year-col">1954</td><td class="wolf-col">004</td>
+                    <td class="year-col">1974</td><td class="wolf-col">034</td>
+                    <td class="year-col">1994</td><td class="wolf-col">030</td>
+                    <td class="year-col">2014</td><td class="wolf-col">079</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1915</td><td class="wolf-col">105</td>
+                    <td class="year-col">1935</td><td class="wolf-col">036</td>
+                    <td class="year-col">1955</td><td class="wolf-col">038</td>
+                    <td class="year-col">1975</td><td class="wolf-col">016</td>
+                    <td class="year-col">1995</td><td class="wolf-col">017</td>
+                    <td class="year-col">2015</td><td class="wolf-col">069</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1916</td><td class="wolf-col">057</td>
+                    <td class="year-col">1936</td><td class="wolf-col">080</td>
+                    <td class="year-col">1956</td><td class="wolf-col">142</td>
+                    <td class="year-col">1976</td><td class="wolf-col">013</td>
+                    <td class="year-col">1996</td><td class="wolf-col">009</td>
+                    <td class="year-col">2016</td><td class="wolf-col">040</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1917</td><td class="wolf-col">104</td>
+                    <td class="year-col">1937</td><td class="wolf-col">115</td>
+                    <td class="year-col">1957</td><td class="wolf-col">190</td>
+                    <td class="year-col">1977</td><td class="wolf-col">028</td>
+                    <td class="year-col">1997</td><td class="wolf-col">021</td>
+                    <td class="year-col">2017</td><td class="wolf-col">021</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1918</td><td class="wolf-col">081</td>
+                    <td class="year-col">1938</td><td class="wolf-col">109</td>
+                    <td class="year-col">1958</td><td class="wolf-col">185</td>
+                    <td class="year-col">1978</td><td class="wolf-col">093</td>
+                    <td class="year-col">1998</td><td class="wolf-col">064</td>
+                    <td class="year-col">2018</td><td class="wolf-col">007</td>
+                </tr>
+                <tr>
+                    <td class="year-col">1919</td><td class="wolf-col">064</td>
+                    <td class="year-col">1939</td><td class="wolf-col">088</td>
+                    <td class="year-col">1959</td><td class="wolf-col">159</td>
+                    <td class="year-col">1979</td><td class="wolf-col">156</td>
+                    <td class="year-col">1999</td><td class="wolf-col">093</td>
+                    <td class="year-col">2019</td><td class="wolf-col">004</td>
+                </tr>
+                <tr>
+                    <td class="year-col"></td><td class="wolf-col"></td>
+                    <td class="year-col"></td><td class="wolf-col"></td>
+                    <td class="year-col"></td><td class="wolf-col"></td>
+                    <td class="year-col"></td><td class="wolf-col"></td>
+                    <td class="year-col"></td><td class="wolf-col"></td>
+                    <td class="year-col">2020</td><td class="wolf-col">008</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="instructions">
+            <strong>For Students:</strong> Use this data table to complete your progressive sampling investigation. 
+            Start with sparse sampling (1900, 1960, 2020), then add decade points, then half-decade points, 
+            and finally dense sampling for specific ranges. Look for patterns as you add more data points!
+        </div>
+    </div>
+</body>
+</html>
